@@ -523,3 +523,4 @@ There is no published roadmap for Rue. The known gaps in the current implementat
 
 No `LICENSE` file is currently included in the repository. Licensing terms for Rue have not yet been established. The Linux packaging template contains an `MIT` license placeholder from the Wails scaffold, which should not be treated as the project license once a license is chosen. Third party dependencies keep their own licenses, and the bundled Inter font includes its license file at `frontend/Inter Font License.txt`.
 # rue
+# rue
